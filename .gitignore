@@ -1,0 +1,24 @@
+# Secrets
+.env
+
+# Scraped data (can be large; regenerate with psgc_scraper.py)
+data/
+
+# Scraper logs
+scraper/scraper.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
